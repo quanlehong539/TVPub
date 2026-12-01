@@ -193,6 +193,12 @@ https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream05/streamPlaylist.m3u8
 #EXTINF:-1 group-title="QUỐC TẾ" tvg-id="beinsportsxtra" tvg-logo="https://resources.beinsportsxtra.com/xtra/logo_bein_sport_xtra_plain_55537aef6c.png", BeIN Sports Xtra
 https://bein-xtra-xumo.amagi.tv/playlistR1080p.m3u8
+#EXTINF:-1 group-title="QUỐC TẾ" tvg-logo="https://www.iscs.co.kr/common/img/gnb/ch8/logo_ch8.png", SCS
+https://live.iscs.co.kr/live/1080p.stream/chunklist.m3u8
+#EXTINF:-1 group-title="QUỐC TẾ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/TeleSUR_logo_%28textless%29.svg/1920px-TeleSUR_logo_%28textless%29.svg.png", TeleSUR English
+https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/chunklist.m3u8
+#EXTINF:-1 group-title="QUỐC TẾ" tvg-logo="https://psi.tv5monde.com/media/static/default/lives/tv5monde-info.png", TV5MONDE Info
+https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
 #EXTINF:-1 group-title="QUỐC TẾ" tvg-id="tv5style" tvg-logo="https://psi.tv5monde.com/media/static/default/lives/tv5monde-style.png", TV5MONDE Style
 https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8
 #EXTINF:-1 group-title="QUỐC TẾ" tvg-id="tv5monde" tvg-logo="https://psi.tv5monde.com/media/static/default/lives/tv5monde-logo.png", TV5MONDE Asie
@@ -213,6 +219,8 @@ https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
 https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m3u8
 #EXTINF:-1 group-title="QUỐC TẾ" tvg-logo="https://tvzvezda.ru/video/_next/static/media/main.9e3f3222.png", Zvezda TV
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
+#EXTINF:-1 group-title="QUỐC TẾ" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/News24_logo.jpg", News24
+https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live_1080p.m3u8
 #EXTINF:-1 group-title="QUỐC TẾ" tvg-id="zoomoo" tvg-logo="https://images.squarespace-cdn.com/content/v1/5c4104e7af209609ea6f281b/b440d39b-935e-4b40-9b6d-edc3d94f11b9/Primary+Logo.png", ZooMoo
 https://zoomoo-samsungau.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 group-title="QUỐC TẾ" tvg-id="tracesportstars" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/4/4d/Tracesportstars2022.png", Trace Sport Stars
@@ -256,6 +264,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=215
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 #EXTINF:-1 group-title="QUỐC TẾ" tvg-id="mbcamerica" tvg-logo="https://img.imbc.com/commons/2018/image/main/mbc-logo.png", MBC
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da92-4d42-896fa2ff3eb3/source/index.m3u8
+#EXTINF:-1 group-title="QUỐC TẾ" tvg-id="cctv4eu" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/CCTV4_logo.png", CCTV4
+https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 #EXTINF:-1 group-title="QUỐC TẾ" tvg-id="clubbingtv" tvg-logo="https://clubbingtv.com/wp-content/uploads/2019/11/Clubbing_TV_logoWhiteCircleSmall-e1575730056140.png", Clubbing TV
 https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
 #EXTINF:-1 group-title="QUỐC TẾ" tvg-id="arirang" tvg-logo="https://img.vtvprime.vn/lN2OAu85CLrie1I6sizfedNPj6ICEaXS3m8v_bzmrU0/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvNzFkMjcyZmItZDBmZS00MTVkLTk5YzktMzczMjBmMDI5NDhlLnBuZw==.png", Arirang
@@ -609,6 +619,134 @@ https://vmttv.dpdns.org/tv360/?id=tv360-10
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://vmttv.dpdns.org/tv360/?id=tv360-11
 
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", MC Bé Soda
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/18803049_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", MC Minh Anh
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/08630179_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", MC Xuka
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/81372019_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV AK47
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/13089167_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV A Kim
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/33168120_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Bon
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/05694781_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Cháo Hành
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/79717045_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Chí Phèo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/85217803_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Giàng A Hủ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/59907539_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Gullit
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/00654178_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Hứa Văn Cường
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/02254511_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Hầu Ka
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/03228629_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Ji Chang Wook
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/85342749_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Kem
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/56477455_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Ken
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/37324344_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Lucky
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/84440961_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Mãnh Long
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/37130641_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV No Name
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/19312362_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Sói Hoang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/31523779_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Spidey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/57057843_tsc.m3u8
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Thạch Tú
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/00580524_tsc.m3u8
+
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", MC Bé Soda
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/18803049_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", MC Minh Anh
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/08630179_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", MC Xuka
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/81372019_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV AK47
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/13089167_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV A Kim
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/33168120_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Bon
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/05694781_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Cháo Hành
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/79717045_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Chí Phèo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/85217803_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Giàng A Hủ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/59907539_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Gullit
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/00654178_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Hứa Văn Cường
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/02254511_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Hầu Ka
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/03228629_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Ji Chang Wook
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/85342749_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Kem
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/56477455_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Ken
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/37324344_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Lucky
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/84440961_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Mãnh Long
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/37130641_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV No Name
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/19312362_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Sói Hoang
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/31523779_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Spidey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/57057843_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE SV2" tvg-logo="https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp", BLV Thạch Tú
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live02.sssjiwjs.app/live/00580524_tsc.flv
+
 #EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Aqua
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://live05.yefpwmc.app/live/18812304_tsc.m3u8
@@ -818,6 +956,76 @@ https://live05.wecile.app/live/90865415.flv
 #EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV3" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV 7up
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://live05.wecile.app/live/78905744.flv
+
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Aqua
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/18812304_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Bí Đao
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/99121525_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Cozy
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/87379114_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV C2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/08552895_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Teppy
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/33860426_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Fanta
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/71426314_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Già Làng
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/14830711_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Hổ Vằn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/07428422_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Lipton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/89756030_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Monster
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/75915087_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Mountain Dew
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/87547578_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Pepsi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/43612277_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Pocari
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/19919577_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Redbull
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/68848594_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Revive
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/33982309_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Rockstar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/82054853_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Samurai
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/07808742_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Soda
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/02456966_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Sprite
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/90725470_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Tarzaan
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/56998120_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV Warrior
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/97885009_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV 247
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/90865415_tsc.flv
+#EXTINF:-1 group-title="🔴 ⚽ 🏀 COLA TV SV4" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/ColaTV_logo.png", BLV 7up
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://live05.yefpwmc.app/live/78905744_tsc.flv
 
 #EXTINF:-1 group-title="🔴 ⚽ GÀ VÀNG 33" tvg-logo="https://raw.githubusercontent.com/quanlehong539/VTC-Now/refs/heads/main/GaVang33_logo.png", BLV Gà Ô Long
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
