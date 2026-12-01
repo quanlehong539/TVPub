@@ -1,14 +1,23 @@
+
 import json
 import urllib.request
 
 TRADATV_API_URL = "https://htdk.httdtvnb.xyz/matches"
 GAVANGTV_API_URL = "https://gavangtv-api.adviceme.io/api/v1/matches"
 COLATV_API_URL = "https://api.gvapi.cc/api/matches"
+
+# ANT LIVE
 ANTLIVE_API_URL = "https://zpqn1.app/api/c5/business/livehouse/index?lang=vie"
+
 OUTPUT_FILE = "TVPubSports.m3u"
+
+
 TRADATV_LOGO = "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgyQCSmQcjlaV591HXja0Chg7VvYZfmRWybUV203d2Jcfr-8VQm-DaOZTln2hqUhXQmEH-7CEpe5pc4Gi3H_uPKE8UarQXY38tNnkEZmFuXXjgeEMh7LH1QlMzk69MN9-O-tse-CZxCYTB0Xl1oOeJzt7n0AZmnLWBtmKD87PyWfNZmopLD1pxLUiswHe9N/s600/TraDaTV_logo.png"
+
 GAVANGTV_LOGO = "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBMx0r-H3ReHAdc_tYvcyeW5wYS_KJcQ_yumoJVfIs5rqMvu18oGGkr55AVSXMdsZMpHS0py9qOS-v8CtOrDYYe19MJYcVG2jffxDWQ2UfPYZtH8wBdieg7WJQtpuWTkgSchYnY_zA5_h65aMD8BRZKVYOILgc0DbMjPpNotW8EkQEwCtmEaAL9FtYF_qv/s197/GaVang33_logo.png"
+
 COLATV_LOGO = "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiszG-AHjhrtvTaL1YsAR7TlCt__G3e61v5F5xS-eSAp2rSKOgWIgb4Ya-FrrGEkuTC-8qntEqBWRDK5jdN-yTuXol0VhsAx7Y534NSzvDFNnGIvNq2S_lDgXKylN9Fl8QTT2L14sY5U5eszhebkLshRph9eYfv1_6eQpTHTfQ2oCOfbdVlsRP3FTC_hETe/s234/ColaTV_logo.png"
+
 ANTLIVE_LOGO = "https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp"
 
 def fetch_json(url: str):
@@ -89,135 +98,10 @@ def build_tradatv_entries(raw_data) -> list[str]:
 
     return lines
 
-def antlive_select_urls(raw_urls) -> list[str]:
-        )
-        return []
 
-    data = raw_data.get("data") or {}
-
-    if not isinstance(data, dict):
-        return []
-
-    lines = []
-    seen_urls = set()
-
-    def add_entry(title, url, avatar_url="", label=""):
-        """Thêm một luồng AntLive và tránh URL trùng."""
-
-        if not url or url in seen_urls:
-            return
-
-        seen_urls.add(url)
-
-        display_title = (
-            f"{title} [{label}]" if label else title
-        )
-
-        logo_attr = (
-            f' tvg-logo="{avatar_url}"'
-            if avatar_url.startswith(("http://", "https://"))
-            else ""
-        )
-
-        lines.append(
-            f'#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANT LIVE" '
-            f'group-logo="{ANTLIVE_LOGO}" '
-            f'{logo_attr}, {display_title}'
-        )
-
-        lines.append(url)
-
-    ongoing_streams = data.get("ongoingLivestreams") or []
-                or "AntLive Livestream"
-            ).strip()
-
-            nick_name = (item.get("nickName") or "").strip()
-
-            avatar_url = (
-                item.get("houseImage")
-                or item.get("userImage")
-                or ""
-            ).strip()
-
-            raw_urls = [
-                item.get("playStreamAddress2"),
-                item.get("playStreamAddress3"),
-                item.get("playStreamAddress"),
-            ]
-
-            selected_urls = antlive_select_urls(raw_urls)
-
-            label = ""
-
-            if nick_name:
-                label = (
-                    nick_name
-                    if nick_name.upper().startswith("BLV ")
-                    else f"BLV {nick_name}"
-                )
-
-            for url in selected_urls:
-                add_entry(
-                    title,
-                    url,
-                    avatar_url,
-                    label,
-                )
-
-    match_streams = data.get("matchLivestreams") or []
-                title = f"{competition_name}: {match_title}"
-            else:
-                title = match_title
-
-            # Link phát trực tiếp của trận đấu
-            raw_urls = [match.get("videoUrl")]
-
-            # Logo BLV
-            anchors = item.get("reservedAnchors") or []
-
-            if isinstance(anchors, list):
-                for anchor in anchors:
-                    if not isinstance(anchor, dict):
-                        continue
-
-                    raw_urls.extend([
-                        anchor.get("playStreamAddress2"),
-                        anchor.get("playStreamAddress3"),
-                        anchor.get("playStreamAddress"),
-                    ])
-
-                    servers = anchor.get("servers") or []
-
-                    if isinstance(servers, list):
-                        raw_urls.extend(servers)
-
-            selected_urls = antlive_select_urls(raw_urls)
-
-            # Dùng ảnh BLV nếu có
-            avatar_url = ""
-
-            if isinstance(anchors, list):
-                for anchor in anchors:
-                    if isinstance(anchor, dict):
-                        avatar_url = (
-                            anchor.get("userImage") or ""
-                        ).strip()
-
-                        if avatar_url:
-                            break
-
-            for url in selected_urls:
-                add_entry(
-                    title,
-                    url,
-                    avatar_url,
-                )
-
-    print(
-        f"AntLive: {len(lines) // 2} luồng được thêm"
-    )
-
-    return lines
+# ==========================================================
+# COLA TV
+# ==========================================================
 
 def build_colatv_entries(raw_data) -> list[str]:
     if not isinstance(raw_data, dict):
@@ -343,6 +227,7 @@ def build_colatv_entries(raw_data) -> list[str]:
 
     return lines
 
+
 def build_gavangtv_entries(raw_data) -> list[str]:
     if not isinstance(raw_data, dict):
         return []
@@ -439,6 +324,224 @@ def build_gavangtv_entries(raw_data) -> list[str]:
 
     return lines
 
+
+# ==========================================================
+# ANT LIVE
+# ==========================================================
+
+def antlive_select_urls(raw_urls) -> list[str]:
+    """Làm sạch URL, loại bỏ trùng và ưu tiên M3U8."""
+
+    valid_urls = list(dict.fromkeys(
+        url.strip()
+        for url in raw_urls
+        if (
+            isinstance(url, str)
+            and url.strip().lower().startswith(("http://", "https://"))
+        )
+    ))
+
+    m3u8_urls = [
+        url for url in valid_urls
+        if ".m3u8" in url.lower()
+    ]
+
+    return m3u8_urls or valid_urls
+
+
+def build_antlive_entries(raw_data) -> list[str]:
+    if not isinstance(raw_data, dict):
+        return []
+
+    if raw_data.get("success") is False:
+        print(
+            "AntLive API báo lỗi: "
+            f"{raw_data.get('code', 'Unknown')}"
+        )
+        return []
+
+    data = raw_data.get("data") or {}
+
+    if not isinstance(data, dict):
+        return []
+
+    lines = []
+    seen_urls = set()
+
+    def add_entry(title, url, avatar_url="", label=""):
+        """Thêm một luồng AntLive và tránh URL trùng."""
+
+        if not url or url in seen_urls:
+            return
+
+        seen_urls.add(url)
+
+        display_title = (
+            f"{title} [{label}]" if label else title
+        )
+
+        logo_attr = (
+            f' tvg-logo="{avatar_url}"'
+            if avatar_url.startswith(("http://", "https://"))
+            else ""
+        )
+
+        lines.append(
+            f'#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANT LIVE" '
+            f'group-logo="{ANTLIVE_LOGO}" '
+            f'{logo_attr}, {display_title}'
+        )
+
+        lines.append(url)
+
+    # ------------------------------------------------------
+    # 1. ONGOING LIVESTREAMS
+    # ------------------------------------------------------
+
+    ongoing_streams = data.get("ongoingLivestreams") or []
+
+    if isinstance(ongoing_streams, list):
+        for item in ongoing_streams:
+            if not isinstance(item, dict):
+                continue
+
+            title = (
+                item.get("houseName")
+                or item.get("houseNameEn")
+                or "AntLive Livestream"
+            ).strip()
+
+            nick_name = (item.get("nickName") or "").strip()
+
+            avatar_url = (
+                item.get("houseImage")
+                or item.get("userImage")
+                or ""
+            ).strip()
+
+            raw_urls = [
+                item.get("playStreamAddress2"),
+                item.get("playStreamAddress3"),
+                item.get("playStreamAddress"),
+            ]
+
+            selected_urls = antlive_select_urls(raw_urls)
+
+            label = ""
+
+            if nick_name:
+                label = (
+                    nick_name
+                    if nick_name.upper().startswith("BLV ")
+                    else f"BLV {nick_name}"
+                )
+
+            for url in selected_urls:
+                add_entry(
+                    title,
+                    url,
+                    avatar_url,
+                    label,
+                )
+
+    # ------------------------------------------------------
+    # 2. MATCH LIVESTREAMS
+    # ------------------------------------------------------
+
+    match_streams = data.get("matchLivestreams") or []
+
+    if isinstance(match_streams, list):
+        for item in match_streams:
+            if not isinstance(item, dict):
+                continue
+
+            result = item.get("result") or {}
+            match = result.get("match") or {}
+
+            if not isinstance(match, dict):
+                continue
+
+            home = match.get("homeTeam") or {}
+            away = match.get("awayTeam") or {}
+
+            competition = match.get("competition") or {}
+
+            home_name = (home.get("name") or "").strip()
+            away_name = (away.get("name") or "").strip()
+
+            if home_name and away_name:
+                match_title = f"{home_name} vs {away_name}"
+            else:
+                match_title = (
+                    home_name or away_name or "Trận đấu AntLive"
+                )
+
+            competition_name = (
+                item.get("competitionName")
+                or competition.get("name")
+                or ""
+            ).strip()
+
+            if competition_name:
+                title = f"{competition_name}: {match_title}"
+            else:
+                title = match_title
+
+            # Link phát trực tiếp của trận đấu
+            raw_urls = [match.get("videoUrl")]
+
+            # Logo BLV
+            anchors = item.get("reservedAnchors") or []
+
+            if isinstance(anchors, list):
+                for anchor in anchors:
+                    if not isinstance(anchor, dict):
+                        continue
+
+                    raw_urls.extend([
+                        anchor.get("playStreamAddress2"),
+                        anchor.get("playStreamAddress3"),
+                        anchor.get("playStreamAddress"),
+                    ])
+
+                    servers = anchor.get("servers") or []
+
+                    if isinstance(servers, list):
+                        raw_urls.extend(servers)
+
+            selected_urls = antlive_select_urls(raw_urls)
+
+            # Dùng ảnh BLV nếu có
+            avatar_url = ""
+
+            if isinstance(anchors, list):
+                for anchor in anchors:
+                    if isinstance(anchor, dict):
+                        avatar_url = (
+                            anchor.get("userImage") or ""
+                        ).strip()
+
+                        if avatar_url:
+                            break
+
+            for url in selected_urls:
+                add_entry(
+                    title,
+                    url,
+                    avatar_url,
+                )
+
+    print(
+        f"AntLive: {len(lines) // 2} luồng được thêm"
+    )
+
+    return lines
+
+
+# ==========================================================
+# BUILD PLAYLIST
+# ==========================================================
+
 def build_m3u() -> str:
     all_entries = ["#EXTM3U"]
 
@@ -462,7 +565,7 @@ def build_m3u() -> str:
             "AntLive",
             ANTLIVE_API_URL,
             build_antlive_entries,
-        )
+        ),
     ]
 
     for source_name, api_url, builder in sources:
