@@ -296,6 +296,5 @@ def main() -> None:
     else:
         print(f"No changes in {OUTPUT_FILE}")
 
-
 if __name__ == "__main__":
     main()
