@@ -567,43 +567,43 @@ https://cdn.adultiptv.net/teen.m3u8
 #EXTINF:-1 group-title="NGƯỜI LỚN", AdultIPTV Threesome
 https://cdn.adultiptv.net/threesome.m3u8
 
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/lemio_logo.png", Lemino TV | Giải trí tạp kỹ
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="Lemino TV" tvg-logo="https://fastv.jp/assets/images/channel/lemio_logo.png", Lemino TV
 https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/golf-life_logo.png", GOLF LIFE | Bí kíp luyện golf
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="GOLF LIFE" tvg-logo="https://fastv.jp/assets/images/channel/golf-life_logo.png", GOLF LIFE
 https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/entame-asia-free_logo.png", エンタメ・アジアFree | Phim Hoa ngữ
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="エンタメ・アジアFree" tvg-logo="https://fastv.jp/assets/images/channel/entame-asia-free_logo.png", Entertainment Asia Free
 https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/fashion-plus_logo.png", FASHION＋ | Thời trang và cuộc sống
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="FASHION＋" tvg-logo="https://fastv.jp/assets/images/channel/fashion-plus_logo.png", FASHION+
 https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/pia-rakugo-zanmai_logo.png", ぴあ落語ざんまい | Hài độc thoại
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="ぴあ落語ざんまい" tvg-logo="https://fastv.jp/assets/images/channel/pia-rakugo-zanmai_logo.png", Pia Rakugo Zanmai
 https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/entame-news_logo.png", オリコンニュース | Tin tức giải trí
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="オリコンニュース" tvg-logo="https://fastv.jp/assets/images/channel/entame-news_logo.png", Oricon News
 https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/anime_logo.png", アニマックスFREE | Phim hoạt hình
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="アニマックスFREE" tvg-logo="https://fastv.jp/assets/images/channel/anime_logo.png", Animax FREE
 https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/marugoto-kyushu_logo.png", 丸ごと九州ch | Tất tần tật về Kyushu
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="丸ごと九州ch" tvg-logo="https://fastv.jp/assets/images/channel/marugoto-kyushu_logo.png", All About Kyushu Channel
 https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/hokkaido_logo.png", 丸ごと北海道ch | Tất tần tật về Hokkaido
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="丸ごと北海道ch" tvg-logo="https://fastv.jp/assets/images/channel/hokkaido_logo.png", All About Hokkaido Channel
 https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/tokai_logo.png", 東海ロキポch | Tất tần tật về Tokai
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="東海ロキポch" tvg-logo="https://fastv.jp/assets/images/channel/tokai_logo.png", Tokai Rokipo Channel
 https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/igoshogi_logo.png", 囲碁・将棋ライト | Cờ vây và cờ tướng Nhật
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="囲碁・将棋ライト" tvg-logo="https://fastv.jp/assets/images/channel/igoshogi_logo.png", Go and Shogi Light
 https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/news_logo.png", Fast TV NEWS Powered by 17LIVE | Thông tin cập nhật
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="Fast TV NEWS Powered by 17LIVE" tvg-logo="https://fastv.jp/assets/images/channel/news_logo.png", Fast TV NEWS Powered by 17LIVE
 https://livetv.fastv.jp/channel_assembly/699989FA00007532CED8/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/hanryu_logo.png", 韓流チャンネル | Văn hóa Hàn lưu
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="韓流チャンネル" tvg-logo="https://fastv.jp/assets/images/channel/hanryu_logo.png", Korean Wave Channel
 https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/ryokou_logo.png", 観るたび | Du lịch và khám phá
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="観るたび" tvg-logo="https://fastv.jp/assets/images/channel/ryokou_logo.png", Every time I watch
 https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/ryouri_logo.png", 今日のごはん、なに？ | Món ngon mỗi tối
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="今日のごはん、なに？" tvg-logo="https://fastv.jp/assets/images/channel/ryouri_logo.png", What's for dinner today?
 https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/camp_logo.png", キャンプ・アウトドアチャンネル | Cắm trại và dã ngoại
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="キャンプ・アウトドアチャンネル" tvg-logo="https://fastv.jp/assets/images/channel/camp_logo.png", Camping & Outdoor Channel
 https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/jidaigeki_logo.png", 時代劇TV | Phim sử thi kinh điển
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="時代劇TV" tvg-logo="https://fastv.jp/assets/images/channel/jidaigeki_logo.png", Historical Drama TV
 https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/business_logo.png", ビジネス・プレミアムチャンネル | Chìa khóa thành công
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="ビジネス・プレミアムチャンネル" tvg-logo="https://fastv.jp/assets/images/channel/business_logo.png", Business Premium Channel
 https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8
-#EXTINF:-1 group-title="FAST TV JAPAN" tvg-logo="https://fastv.jp/assets/images/channel/pet_logo.png", ペットTV | Bạn của thú cưng
+#EXTINF:-1 group-title="FAST TV JAPAN" tvg-name="ペットTV" tvg-logo="https://fastv.jp/assets/images/channel/pet_logo.png", Pet TV
 https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
 
 #EXTINF:-1 group-title="ONE VTV - FAST CHANNELS" tvg-id="vtvprime-fast-phim-viet" tvg-logo="https://img.vtvprime.vn/BbWQKcX8QrPq7VZkouPkWNzf-Ka5rP_ltNq1JsK2qJw/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvMmRlMjA5NmMtMWJiMC00ODgzLTlhZGMtNjZiZTRiNzNmYjE5LnBuZw==.png", VTVprime Phim Việt
