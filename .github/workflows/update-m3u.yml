@@ -2,8 +2,8 @@ name: Update M3U Playlist
 
 on:
   schedule:
-    # 4 lần mỗi giờ, cách nhau 12, 24, 36 và 48 phút
-    - cron: "*/12,*/24,*/36,*/48 * * * *"
+    # 5 lần mỗi giờ, cách nhau 10, 20, 30, 40 và 50 phút
+    - cron: "*/10,*/20,*/30,*/40,*/50 * * * *"
 
   workflow_dispatch:
 
