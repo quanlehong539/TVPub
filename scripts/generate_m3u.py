@@ -3,11 +3,9 @@ import urllib.request
 
 GAVANGTV_API_URL = "https://gavangtv-api.adviceme.io/api/v1/matches"
 COLATV_API_URL = "https://api.gvapi.cc/api/matches"
-ANTLIVE_API_URL = "https://zpqn1.app/api/c5/business/livehouse/index"
 OUTPUT_FILE = "TVPubSports.m3u"
 GAVANGTV_LOGO = "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBMx0r-H3ReHAdc_tYvcyeW5wYS_KJcQ_yumoJVfIs5rqMvu18oGGkr55AVSXMdsZMpHS0py9qOS-v8CtOrDYYe19MJYcVG2jffxDWQ2UfPYZtH8wBdieg7WJQtpuWTkgSchYnY_zA5_h65aMD8BRZKVYOILgc0DbMjPpNotW8EkQEwCtmEaAL9FtYF_qv/s197/GaVang33_logo.png"
 COLATV_LOGO = "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiszG-AHjhrtvTaL1YsAR7TlCt__G3e61v5F5xS-eSAp2rSKOgWIgb4Ya-FrrGEkuTC-8qntEqBWRDK5jdN-yTuXol0VhsAx7Y534NSzvDFNnGIvNq2S_lDgXKylN9Fl8QTT2L14sY5U5eszhebkLshRph9eYfv1_6eQpTHTfQ2oCOfbdVlsRP3FTC_hETe/s234/ColaTV_logo.png"
-ANTLIVE_LOGO = "https://raw.githubusercontent.com/quanlehong539/TVPub/refs/heads/main/AntLive_logo.webp"
 
 def fetch_json(url: str):
     req = urllib.request.Request(
@@ -245,86 +243,10 @@ def build_gavangtv_entries(raw_data) -> list[str]:
 
     return lines
 
-def build_antlive_entries(raw_data) -> list[str]:
-    if not isinstance(raw_data, dict):
-        return []
-
-    data_obj = raw_data.get("data") or {}
-
-    if not isinstance(data_obj, dict):
-        return []
-
-    lines = []
-
-    # Hàm chuẩn hóa tên BLV
-    def format_blv(name):
-        name = (name or "").strip()
-
-        if not name:
-            return ""
-
-        if name.upper().startswith("BLV "):
-            return name
-
-        return f"BLV {name}"
-
-    # Hàm lấy các link livestream
-            anchors = []
-
-            appointment_anchors = (
-                item.get("anchorAppointmentVoList") or []
-            )
-
-            reserved_anchors = (
-                item.get("reservedAnchors") or []
-            )
-
-            if isinstance(appointment_anchors, list):
-                anchors.extend(appointment_anchors)
-
-            if isinstance(reserved_anchors, list):
-                anchors.extend(reserved_anchors)
-
-            added_any = False
-
-            # Lấy stream từ BLV
-            for anchor in anchors:
-                if not isinstance(anchor, dict):
-                    continue
-
-                if add_entry(
-                    title,
-                    anchor,
-                    fallback_logo
-                ):
-                    added_any = True
-
-            # Fallback sang videoUrl nếu không có stream BLV
-            if not added_any:
-                video_url = (
-                    match.get("videoUrl") or ""
-                ).strip()
-
-                if video_url:
-                    lines.append(
-                        f'#EXTINF:-1 group-title="🔴 ⚽ 🏀 ANTLIVE" '
-                        f'group-logo="{ANTLIVE_LOGO}" '
-                        f'tvg-logo="{fallback_logo}", {title}'
-                    )
-
-                    lines.append(video_url)
-
-    return lines
-
 def build_m3u() -> str:
     all_entries = ["#EXTM3U"]
 
     sources = [
-        (
-            "Antlive",
-            ANTLIVE_API_URL,
-            build_antlive_entries,
-        ),
         (
             "Cola TV",
             COLATV_API_URL,
